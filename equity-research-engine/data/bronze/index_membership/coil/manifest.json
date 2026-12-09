@@ -1,0 +1,10 @@
+{
+    "dataset": "sp500_index_membership",
+    "source": "coiltrade",
+    "source_url": "https://raw.githubusercontent.com/coiltrade/point-in-time-sp500/main/data/membership.json",
+    "retrieved_at_utc": "2026-12-04T17:06:12.361152+00:00",
+    "file_name": "membership.json",
+    "file_size_bytes": 27029,
+    "sha256": "6bedcb36dbf5713bec084f8b4c44ea7d59680a0a05a39a1214d712c52f00df19",
+    "data_license": "CC BY 4.0"
+}
